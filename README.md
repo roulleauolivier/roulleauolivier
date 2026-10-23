@@ -1,7 +1,7 @@
 <h1 align="center">Olivier Roulleau</h1>
 
 <p align="center">
-Étudiant en BUT Réseaux & Télécommunications
+Étudiant en première année de BUT Réseaux & Télécommunications
 </p>
 
 ## À propos
@@ -41,8 +41,7 @@ Par la suite j'aimerais bien me mettre à la VoIP, passer à de l'IaC complète 
 ### Projets personnels
 
 * Conception et simulation de composants processeurs simples (comme une UAL 8-bit reliée à des registres)
-* Création de scripts d'automatisation système en Bash et Python
-* Expérimentations sur des systèmes embarqués et développement bas niveau
+* Création d'une plateforme de gamehosting (privée) pour expérimenter de l'IaC et de l'approvisionnement automatisé. (en cours)
 
 ## Me retrouver
 
