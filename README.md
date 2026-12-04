@@ -29,5 +29,5 @@
 ### Travaux
 
 - **Homelab** : infrastructure sous Proxmox VE, conteneurs LXC/Docker, supervision (Prometheus/Grafana) et sauvegardes.
-- **Gamehosting** : déploiement automatisé de serveurs de jeux via IaC.
+- **Gamehosting** : déploiement de serveurs de jeux via IaC.
 - **Architecture** : conception et simulation de composants logiques simples (UAL 8-bit).
